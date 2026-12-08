@@ -13,7 +13,7 @@
   }).join('');
   var aboutActive = path === 'about.html' ? ' active' : '';
   document.getElementById('sidebar').innerHTML =
-    '<div class="brand">Your Name</div>' +
+    '<div class="brand">Yuxuan Li</div>' +
     '<div class="brand-sub">Portfolio · 2026</div>' +
     '<p class="nav-label">Works</p>' +
     '<ul class="nav-list">' + items + '</ul>' +
