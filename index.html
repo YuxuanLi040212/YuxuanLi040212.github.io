@@ -37,7 +37,9 @@
   .section-note{color:var(--muted);font-size:14px;margin:0 0 40px}
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s ease}
+  a.card{display:block}
   .card:hover{transform:translateY(-4px)}
+  .open-link{display:inline-block;margin-top:16px;font-size:13px;color:var(--accent)}
   .cover{aspect-ratio:4/3;background:#efece6;display:grid;place-items:center;color:#a19a90;font-size:13px;letter-spacing:.1em}
   .cover-img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
   .card-body{padding:22px 24px 26px}
@@ -88,40 +90,53 @@
   <section id="work" class="wrap">
     <p class="eyebrow">Selected work</p>
     <h2>精选作品</h2>
-    <p class="section-note">把 <code>div.cover</code> 换成 <code>&lt;img class="cover-img" src="assets/作品.jpg"&gt;</code> 即可放上真实作品图。</p>
+    <p class="section-note">点击任意卡片查看完整 PDF · 共 5 组作品</p>
     <div class="grid">
-      <article class="card">
-        <div class="cover">封面 01</div>
+      <a class="card" href="works/mold.pdf" target="_blank" rel="noopener">
+        <img class="cover-img" src="assets/covers/mold.jpg" alt="Relocation, Migration and Belonging 作品封面">
         <div class="card-body">
-          <div class="card-meta">品牌设计 · 2026</div>
-          <h3>作品标题一</h3>
-          <p>一句话说清项目背景、你的角色和成果。</p>
+          <div class="card-meta">概念影像 · 8 页</div>
+          <h3>Relocation, Migration and Belonging</h3>
+          <p>以培养皿中的黏菌为媒介，把伦敦移民的迁徙经历与归属感转化为共同生长的生命形态。</p>
+          <span class="open-link">查看完整 PDF ↗</span>
         </div>
-      </article>
-      <article class="card">
-        <div class="cover">封面 02</div>
+      </a>
+      <a class="card" href="works/apple.pdf" target="_blank" rel="noopener">
+        <img class="cover-img" src="assets/covers/apple.jpg" alt="Final Show 作品封面">
         <div class="card-body">
-          <div class="card-meta">视觉设计 · 2025</div>
-          <h3>作品标题二</h3>
-          <p>一句话说清项目背景、你的角色和成果。</p>
+          <div class="card-meta">展览记录 · 5 页</div>
+          <h3>Final Show</h3>
+          <p>毕业展现场：被颜料浸染的苹果堆叠在藤篮中，关于物、色彩与展示方式的一次记录。</p>
+          <span class="open-link">查看完整 PDF ↗</span>
         </div>
-      </article>
-      <article class="card">
-        <div class="cover">封面 03</div>
+      </a>
+      <a class="card" href="works/identity.pdf" target="_blank" rel="noopener">
+        <img class="cover-img" src="assets/covers/identity.jpg" alt="Identity 作品封面">
         <div class="card-body">
-          <div class="card-meta">交互设计 · 2025</div>
-          <h3>作品标题三</h3>
-          <p>一句话说清项目背景、你的角色和成果。</p>
+          <div class="card-meta">人像摄影 · 4 页</div>
+          <h3>Identity</h3>
+          <p>八位人物的肖像研究，用光线、姿态与服装呈现身份的多重面貌。</p>
+          <span class="open-link">查看完整 PDF ↗</span>
         </div>
-      </article>
-      <article class="card">
-        <div class="cover">封面 04</div>
+      </a>
+      <a class="card" href="works/dragqueen.pdf" target="_blank" rel="noopener">
+        <img class="cover-img" src="assets/covers/dragqueen.jpg" alt="Drag Queen 作品封面">
         <div class="card-body">
-          <div class="card-meta">插画 · 2024</div>
-          <h3>作品标题四</h3>
-          <p>一句话说清项目背景、你的角色和成果。</p>
+          <div class="card-meta">表演摄影 · 1 页</div>
+          <h3>Drag Queen</h3>
+          <p>高饱和色彩与舞台姿态构成的变装表演影像，探索性别表达与戏剧化的身体。</p>
+          <span class="open-link">查看完整 PDF ↗</span>
         </div>
-      </article>
+      </a>
+      <a class="card" href="works/body.pdf" target="_blank" rel="noopener">
+        <img class="cover-img" src="assets/covers/body.jpg" alt="Body 作品封面">
+        <div class="card-body">
+          <div class="card-meta">行为艺术 · 3 页</div>
+          <h3>Body</h3>
+          <p>身体被透明塑料袋包裹的连续影像，借由受限的动作用视觉语言探讨生育、束缚与自由。</p>
+          <span class="open-link">查看完整 PDF ↗</span>
+        </div>
+      </a>
     </div>
   </section>
 
