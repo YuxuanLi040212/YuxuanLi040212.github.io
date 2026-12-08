@@ -41,7 +41,7 @@ h1{font-size:clamp(30px,4.4vw,52px);line-height:1.14;letter-spacing:-.035em;marg
 .about-grid{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:start}
 .portrait{overflow:hidden}
 .portrait img{width:100%;height:auto;display:block}
-.about-grid p{color:var(--muted);max-width:660px}
+.about-grid p{color:var(--muted);max-width:660px;margin:0}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .tag{font-size:12px;padding:4px 0;margin-right:16px;color:var(--muted)}
 .contact-line{margin-top:56px;font-size:15px;color:var(--muted)}
