@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>你的名字 — 作品集</title>
-<meta name="description" content="你的名字的设计作品集">
+<title>Portfolio — Your Name</title>
+<meta name="description" content="Selected works by Your Name — image-making, identity, performance and the body.">
 <style>
   :root{
     --bg:#fbfaf8; --fg:#1b1b1b; --muted:#70706b; --line:#e7e4df;
@@ -13,7 +13,7 @@
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--fg);
-    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
     line-height:1.65;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
@@ -28,24 +28,24 @@
   .hero{padding-top:112px;padding-bottom:96px}
   .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.12;letter-spacing:-.04em;margin:0 0 24px;font-weight:600}
   .hero h1 span{color:var(--accent)}
-  .hero p.lead{font-size:18px;color:var(--muted);max-width:620px;margin:0 0 36px}
+  .hero p.lead{font-size:18px;color:var(--muted);max-width:640px;margin:0 0 36px}
   .actions{display:flex;gap:12px;flex-wrap:wrap}
   .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-size:14px;border:1px solid var(--fg)}
   .btn.primary{background:var(--fg);color:#fff}
   .btn:hover{opacity:.82}
   h2{font-size:28px;letter-spacing:-.02em;margin:0 0 8px;font-weight:600}
-  .section-note{color:var(--muted);font-size:14px;margin:0 0 40px}
-  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s ease}
-  a.card{display:block}
-  .card:hover{transform:translateY(-4px)}
-  .open-link{display:inline-block;margin-top:16px;font-size:13px;color:var(--accent)}
-  .cover{aspect-ratio:4/3;background:#efece6;display:grid;place-items:center;color:#a19a90;font-size:13px;letter-spacing:.1em}
-  .cover-img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-  .card-body{padding:22px 24px 26px}
-  .card-meta{font-size:12px;color:var(--muted);letter-spacing:.06em}
-  .card h3{font-size:19px;margin:8px 0 10px;font-weight:600}
-  .card p{font-size:14px;color:var(--muted);margin:0}
+  .section-note{color:var(--muted);font-size:14px;margin:0 0 24px}
+  .project{padding:72px 0;border-top:1px solid var(--line)}
+  .project-head{display:grid;grid-template-columns:100px 1fr;gap:28px;margin-bottom:32px;align-items:start}
+  .project-num{font-size:13px;color:var(--accent);letter-spacing:.08em;padding-top:6px}
+  .project h3{font-size:clamp(24px,4vw,36px);line-height:1.2;letter-spacing:-.03em;margin:0 0 14px;font-weight:600}
+  .project-meta{font-size:12px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+  .project-desc{color:var(--muted);max-width:700px;margin:0}
+  .pdf-link{display:inline-block;margin-top:14px;font-size:12px;color:var(--accent);border-bottom:1px solid var(--accent)}
+  .pages{display:grid;gap:14px}
+  .pages figure{margin:0}
+  .pages img{width:100%;display:block;border-radius:8px;background:#efece6}
+  .pages figcaption{font-size:11px;color:var(--muted);margin-top:6px;letter-spacing:.05em}
   .about{display:grid;grid-template-columns:240px 1fr;gap:56px;align-items:start}
   .portrait{aspect-ratio:1;border-radius:50%;background:#efece6;display:grid;place-items:center;color:#a19a90;font-size:13px;overflow:hidden}
   .portrait img{width:100%;height:100%;object-fit:cover}
@@ -57,21 +57,22 @@
   .links{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;font-size:14px;color:var(--muted)}
   footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
   @media(max-width:720px){
-    section{padding:64px 0}.hero{padding-top:72px}.grid{grid-template-columns:1fr}
+    section{padding:64px 0}.hero{padding-top:72px}
+    .project-head{grid-template-columns:1fr;gap:8px}
     .about{grid-template-columns:1fr;gap:28px}.portrait{max-width:180px}.contact{padding:28px}
     nav ul{gap:16px;font-size:13px}
   }
-  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header>
   <nav class="wrap">
-    <a class="logo" href="#top">你的名字</a>
+    <a class="logo" href="#top">Your Name</a>
     <ul>
-      <li><a href="#work">作品</a></li>
-      <li><a href="#about">关于</a></li>
-      <li><a href="#contact">联系</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
@@ -79,77 +80,121 @@
 <main id="top">
   <section class="hero wrap">
     <p class="eyebrow">Portfolio · 2026</p>
-    <h1>你好，我是你的名字。<br>做 <span>有温度的设计</span>。</h1>
-    <p class="lead">这里放一两句介绍你自己：你做什么、擅长什么、你希望别人怎么记住你。</p>
+    <h1>Hi, I'm Your Name.<br>I make <span>work that asks questions</span>.</h1>
+    <p class="lead">A selection of projects across image-making, identity, performance and the body. Every page is shown in full — just scroll.</p>
     <div class="actions">
-      <a class="btn primary" href="#work">看作品</a>
-      <a class="btn" href="#contact">联系我</a>
+      <a class="btn primary" href="#work">View work</a>
+      <a class="btn" href="#contact">Get in touch</a>
     </div>
   </section>
 
   <section id="work" class="wrap">
     <p class="eyebrow">Selected work</p>
-    <h2>精选作品</h2>
-    <p class="section-note">点击任意卡片查看完整 PDF · 共 5 组作品</p>
-    <div class="grid">
-      <a class="card" href="works/mold.pdf" target="_blank" rel="noopener">
-        <img class="cover-img" src="assets/covers/mold.jpg" alt="Relocation, Migration and Belonging 作品封面">
-        <div class="card-body">
-          <div class="card-meta">概念影像 · 8 页</div>
+    <h2>Selected work</h2>
+    <p class="section-note">Five projects, shown in full — no clicks needed.</p>
+
+    <article class="project" id="mold">
+      <div class="project-head">
+        <div class="project-num">01 / 05</div>
+        <div>
+          <div class="project-meta">Conceptual imaging · 8 pages</div>
           <h3>Relocation, Migration and Belonging</h3>
-          <p>以培养皿中的黏菌为媒介，把伦敦移民的迁徙经历与归属感转化为共同生长的生命形态。</p>
-          <span class="open-link">查看完整 PDF ↗</span>
+          <p class="project-desc">Using slime mould in petri dishes as a medium, this project translates the experience of migration and belonging in London into a shared, living form.</p>
+          <a class="pdf-link" href="works/mold.pdf" target="_blank" rel="noopener">Download PDF ↗</a>
         </div>
-      </a>
-      <a class="card" href="works/apple.pdf" target="_blank" rel="noopener">
-        <img class="cover-img" src="assets/covers/apple.jpg" alt="Final Show 作品封面">
-        <div class="card-body">
-          <div class="card-meta">展览记录 · 5 页</div>
+      </div>
+      <div class="pages">
+        <figure><img src="works/pages/mold/01.jpg" alt="Relocation, Migration and Belonging, page 1" loading="lazy"><figcaption>01 / 08</figcaption></figure>
+        <figure><img src="works/pages/mold/02.jpg" alt="Relocation, Migration and Belonging, page 2" loading="lazy"><figcaption>02 / 08</figcaption></figure>
+        <figure><img src="works/pages/mold/03.jpg" alt="Relocation, Migration and Belonging, page 3" loading="lazy"><figcaption>03 / 08</figcaption></figure>
+        <figure><img src="works/pages/mold/04.jpg" alt="Relocation, Migration and Belonging, page 4" loading="lazy"><figcaption>04 / 08</figcaption></figure>
+        <figure><img src="works/pages/mold/05.jpg" alt="Relocation, Migration and Belonging, page 5" loading="lazy"><figcaption>05 / 08</figcaption></figure>
+        <figure><img src="works/pages/mold/06.jpg" alt="Relocation, Migration and Belonging, page 6" loading="lazy"><figcaption>06 / 08</figcaption></figure>
+        <figure><img src="works/pages/mold/07.jpg" alt="Relocation, Migration and Belonging, page 7" loading="lazy"><figcaption>07 / 08</figcaption></figure>
+        <figure><img src="works/pages/mold/08.jpg" alt="Relocation, Migration and Belonging, page 8" loading="lazy"><figcaption>08 / 08</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="apple">
+      <div class="project-head">
+        <div class="project-num">02 / 05</div>
+        <div>
+          <div class="project-meta">Installation documentation · 5 pages</div>
           <h3>Final Show</h3>
-          <p>毕业展现场：被颜料浸染的苹果堆叠在藤篮中，关于物、色彩与展示方式的一次记录。</p>
-          <span class="open-link">查看完整 PDF ↗</span>
+          <p class="project-desc">Installation view from the final show: pigment-stained apples stacked in a woven basket — a record of objects, colour and display.</p>
+          <a class="pdf-link" href="works/apple.pdf" target="_blank" rel="noopener">Download PDF ↗</a>
         </div>
-      </a>
-      <a class="card" href="works/identity.pdf" target="_blank" rel="noopener">
-        <img class="cover-img" src="assets/covers/identity.jpg" alt="Identity 作品封面">
-        <div class="card-body">
-          <div class="card-meta">人像摄影 · 4 页</div>
+      </div>
+      <div class="pages">
+        <figure><img src="works/pages/apple/01.jpg" alt="Final Show, page 1" loading="lazy"><figcaption>01 / 05</figcaption></figure>
+        <figure><img src="works/pages/apple/02.jpg" alt="Final Show, page 2" loading="lazy"><figcaption>02 / 05</figcaption></figure>
+        <figure><img src="works/pages/apple/03.jpg" alt="Final Show, page 3" loading="lazy"><figcaption>03 / 05</figcaption></figure>
+        <figure><img src="works/pages/apple/04.jpg" alt="Final Show, page 4" loading="lazy"><figcaption>04 / 05</figcaption></figure>
+        <figure><img src="works/pages/apple/05.jpg" alt="Final Show, page 5" loading="lazy"><figcaption>05 / 05</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="identity">
+      <div class="project-head">
+        <div class="project-num">03 / 05</div>
+        <div>
+          <div class="project-meta">Portrait photography · 4 pages</div>
           <h3>Identity</h3>
-          <p>八位人物的肖像研究，用光线、姿态与服装呈现身份的多重面貌。</p>
-          <span class="open-link">查看完整 PDF ↗</span>
+          <p class="project-desc">A portrait study of eight individuals, where light, posture and clothing reveal multiple layers of identity.</p>
+          <a class="pdf-link" href="works/identity.pdf" target="_blank" rel="noopener">Download PDF ↗</a>
         </div>
-      </a>
-      <a class="card" href="works/dragqueen.pdf" target="_blank" rel="noopener">
-        <img class="cover-img" src="assets/covers/dragqueen.jpg" alt="Drag Queen 作品封面">
-        <div class="card-body">
-          <div class="card-meta">表演摄影 · 1 页</div>
+      </div>
+      <div class="pages">
+        <figure><img src="works/pages/identity/01.jpg" alt="Identity, page 1" loading="lazy"><figcaption>01 / 04</figcaption></figure>
+        <figure><img src="works/pages/identity/02.jpg" alt="Identity, page 2" loading="lazy"><figcaption>02 / 04</figcaption></figure>
+        <figure><img src="works/pages/identity/03.jpg" alt="Identity, page 3" loading="lazy"><figcaption>03 / 04</figcaption></figure>
+        <figure><img src="works/pages/identity/04.jpg" alt="Identity, page 4" loading="lazy"><figcaption>04 / 04</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="dragqueen">
+      <div class="project-head">
+        <div class="project-num">04 / 05</div>
+        <div>
+          <div class="project-meta">Performance photography · 1 page</div>
           <h3>Drag Queen</h3>
-          <p>高饱和色彩与舞台姿态构成的变装表演影像，探索性别表达与戏剧化的身体。</p>
-          <span class="open-link">查看完整 PDF ↗</span>
+          <p class="project-desc">High-saturation colour and staged gestures in drag performance imagery, exploring gender expression and the theatrical body.</p>
+          <a class="pdf-link" href="works/dragqueen.pdf" target="_blank" rel="noopener">Download PDF ↗</a>
         </div>
-      </a>
-      <a class="card" href="works/body.pdf" target="_blank" rel="noopener">
-        <img class="cover-img" src="assets/covers/body.jpg" alt="Body 作品封面">
-        <div class="card-body">
-          <div class="card-meta">行为艺术 · 3 页</div>
+      </div>
+      <div class="pages">
+        <figure><img src="works/pages/dragqueen/01.jpg" alt="Drag Queen, page 1" loading="lazy"><figcaption>01 / 01</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="project" id="body">
+      <div class="project-head">
+        <div class="project-num">05 / 05</div>
+        <div>
+          <div class="project-meta">Performance &amp; body art · 3 pages</div>
           <h3>Body</h3>
-          <p>身体被透明塑料袋包裹的连续影像，借由受限的动作用视觉语言探讨生育、束缚与自由。</p>
-          <span class="open-link">查看完整 PDF ↗</span>
+          <p class="project-desc">A sequence of images with the body wrapped in transparent plastic, using restricted movement to speak about fertility, constraint and freedom.</p>
+          <a class="pdf-link" href="works/body.pdf" target="_blank" rel="noopener">Download PDF ↗</a>
         </div>
-      </a>
-    </div>
+      </div>
+      <div class="pages">
+        <figure><img src="works/pages/body/01.jpg" alt="Body, page 1" loading="lazy"><figcaption>01 / 03</figcaption></figure>
+        <figure><img src="works/pages/body/02.jpg" alt="Body, page 2" loading="lazy"><figcaption>02 / 03</figcaption></figure>
+        <figure><img src="works/pages/body/03.jpg" alt="Body, page 3" loading="lazy"><figcaption>03 / 03</figcaption></figure>
+      </div>
+    </article>
   </section>
 
   <section id="about" class="wrap">
     <p class="eyebrow">About</p>
-    <h2>关于我</h2>
+    <h2>About me</h2>
     <div class="about">
-      <div class="portrait">你的照片</div>
+      <div class="portrait">Your photo</div>
       <div>
-        <p>用两三段写你的经历、你关注的方向、你在找什么样的机会。保持具体，少用形容词——比如“主导过 X 项目的视觉系统，服务 10 万用户”比“经验丰富、热爱设计”更有说服力。</p>
+        <p>Your Name is an artist and designer working across image-making, installation and performance. The practice looks at migration, identity and the body through close observation and simple, direct materials.</p>
         <div class="tags">
-          <span class="tag">品牌视觉</span><span class="tag">UI / UX</span>
-          <span class="tag">插画</span><span class="tag">动效</span><span class="tag">Figma</span>
+          <span class="tag">Image-making</span><span class="tag">Identity</span>
+          <span class="tag">Performance</span><span class="tag">Installation</span><span class="tag">Photography</span>
         </div>
       </div>
     </div>
@@ -158,19 +203,19 @@
   <section id="contact" class="wrap">
     <div class="contact">
       <p class="eyebrow">Contact</p>
-      <h2>聊聊吧</h2>
-      <p style="color:var(--muted)">有合作或想法，欢迎发邮件给我：</p>
+      <h2>Get in touch</h2>
+      <p style="color:var(--muted)">Have a project or an idea? Drop me a line:</p>
       <p><a href="mailto:Liyuxuan7033@gmail.com">Liyuxuan7033@gmail.com</a></p>
       <div class="links">
         <a href="https://github.com/YuxuanLi040212">GitHub</a>
-        <a href="#">Dribbble / Behance（换成你的链接）</a>
+        <a href="#">Behance / Instagram — add your links</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">© 2026 你的名字 · 用 GitHub Pages 搭建</div>
+  <div class="wrap">© 2026 Your Name · Built with GitHub Pages</div>
 </footer>
 </body>
 </html>
