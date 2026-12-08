@@ -38,16 +38,15 @@ h1{font-size:clamp(30px,4.4vw,52px);line-height:1.14;letter-spacing:-.035em;marg
 .pages img{width:100%;display:block;border-radius:8px;background:#efece6}
 .pages figcaption{font-size:11px;color:var(--muted);margin-top:6px;letter-spacing:.06em}
 
-.about-grid{display:grid;grid-template-columns:200px 1fr;gap:48px;align-items:start}
+.about-grid{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:start}
 .portrait{overflow:hidden}
 .portrait img{width:100%;height:auto;display:block}
 .about-grid p{color:var(--muted);max-width:660px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.tag{font-size:12px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
-.contact-box{margin-top:56px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:40px}
-h2{font-size:24px;letter-spacing:-.02em;margin:0 0 12px;font-weight:600}
-.contact-box a{color:var(--accent)}
-.contact-links{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;font-size:14px;color:var(--muted)}
+.tag{font-size:12px;padding:4px 0;margin-right:16px;color:var(--muted)}
+.contact-line{margin-top:56px;font-size:15px;color:var(--muted)}
+.contact-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:16px}
+.contact-line a{color:var(--accent);border-bottom:1px solid var(--accent)}
 
 @media(max-width:820px){
   :root{--sidebar:0px}
@@ -58,7 +57,7 @@ h2{font-size:24px;letter-spacing:-.02em;margin:0 0 12px;font-weight:600}
   .nav-footer{margin-top:16px;padding-top:16px}
   .content{margin-left:0;padding:0 20px}
   .inner{padding:40px 0 64px}
-  .about-grid{grid-template-columns:1fr;gap:24px}
-  .portrait{max-width:160px}
+  .about-grid{grid-template-columns:1fr;gap:28px}
+  .portrait{max-width:320px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
