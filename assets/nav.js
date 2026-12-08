@@ -1,10 +1,10 @@
 (function () {
   var works = [
-    { file: 'index.html',     num: '01', label: 'Relocation / Migration' },
-    { file: 'apple.html',     num: '02', label: 'Final Show' },
-    { file: 'identity.html',  num: '03', label: 'Identity' },
-    { file: 'dragqueen.html', num: '04', label: 'Drag Queen' },
-    { file: 'body.html',      num: '05', label: 'Body' }
+    { file: 'index.html',     num: '01', label: 'Migration and Relocation' },
+    { file: 'apple.html',     num: '02', label: 'Real Beauty' },
+    { file: 'identity.html',  num: '03', label: 'Relational Identity' },
+    { file: 'dragqueen.html', num: '04', label: 'Queer Visibility' },
+    { file: 'body.html',      num: '05', label: 'Outward and Away' }
   ];
   var path = location.pathname.split('/').pop() || 'index.html';
   var items = works.map(function (w) {
